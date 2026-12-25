@@ -1,0 +1,14 @@
+{
+  "name": "autograpp",
+  "version": "1.0.0",
+  "description": "Autograpp MCP: autografiá obras con sello de tiempo RFC 3161 y verificá autografías desde Gemini CLI.",
+  "mcpServers": {
+    "autograpp": {
+      "httpUrl": "https://autogr.app/api/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
